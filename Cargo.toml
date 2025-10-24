@@ -1,0 +1,7 @@
+[package]
+name = "tftp_client_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tftp_client = "0.3.0"
